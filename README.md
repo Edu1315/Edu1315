@@ -14,3 +14,31 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Título: Página de apresentação.
+
+## Outro Título.
+
+### Terceiro título.
+
+Olá, meu nome é **Eduardo Varela Becker**
+
+Lista itemizada:
+
+- Disciplina BigData
+- Disciplina BackEnd
+- Disciplina FrontEnd
+- 
+
+Lista Numerada
+
+1. Digitro
+1. Softpan
+1. Sea
+
+link: [GitHub](https://github.com/Edu1315/Edu1315)
+
+```python
+print ("Hello Word!")
+```
+
+! [Foto principal] ()
